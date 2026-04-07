@@ -1,0 +1,12 @@
+{
+  "name": "@example/my-pkg",
+  "version": "1.0.0",
+  "private": true,
+  "bin": {
+    "my-bin": "./bin/index.js"
+  },
+  "optionalDependencies": {
+    "@example/my-pkg-linux-arm64": "file:dist/my-pkg-linux-arm64-1.0.0.tgz",
+    "@example/my-pkg-darwin-arm64": "file:dist/my-pkg-darwin-arm64-1.0.0.tgz"
+  }
+}

@@ -1,0 +1,43 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+overrides:
+  '@example/my-pkg': workspace:*
+
+importers:
+
+  .: {}
+
+  packages/my-pkg:
+    optionalDependencies:
+      '@example/my-pkg-darwin-arm64':
+        specifier: file:dist/my-pkg-darwin-arm64-1.0.0.tgz
+        version: file:packages/my-pkg/dist/my-pkg-darwin-arm64-1.0.0.tgz
+      '@example/my-pkg-linux-arm64':
+        specifier: file:dist/my-pkg-linux-arm64-1.0.0.tgz
+        version: file:packages/my-pkg/dist/my-pkg-linux-arm64-1.0.0.tgz
+
+packages:
+
+  '@example/my-pkg-darwin-arm64@file:packages/my-pkg/dist/my-pkg-darwin-arm64-1.0.0.tgz':
+    resolution: {integrity: sha512-FwYWezOOB+NPOBKoCzh+Q/1iBnLkgR5h2WVv9N7SYONvEIqA4A5MbQZF1fL2fe3BRV7XrMOG5V1ROQBYRJJ8/g==, tarball: file:packages/my-pkg/dist/my-pkg-darwin-arm64-1.0.0.tgz}
+    version: 1.0.0
+    cpu: [arm64]
+    os: [darwin]
+
+  '@example/my-pkg-linux-arm64@file:packages/my-pkg/dist/my-pkg-linux-arm64-1.0.0.tgz':
+    resolution: {integrity: sha512-cY5KMRU4XzRJ+bT7YDc6RSWYWnR5IgFKR1YnD+w369tdc4HzJQA/kEZmmTUmHvHX/JFYhSZoeh/519YXRXAmrw==, tarball: file:packages/my-pkg/dist/my-pkg-linux-arm64-1.0.0.tgz}
+    version: 1.0.0
+    cpu: [arm64]
+    os: [linux]
+
+snapshots:
+
+  '@example/my-pkg-darwin-arm64@file:packages/my-pkg/dist/my-pkg-darwin-arm64-1.0.0.tgz':
+    optional: true
+
+  '@example/my-pkg-linux-arm64@file:packages/my-pkg/dist/my-pkg-linux-arm64-1.0.0.tgz':
+    optional: true
